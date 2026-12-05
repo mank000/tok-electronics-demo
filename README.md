@@ -1,5 +1,13 @@
 # ток. — учебный магазин электроники
 
+## Engineering overview (English)
+
+Django/PostgreSQL demonstration storefront with stock reservation and expiry, coupon redemption, order transitions, Telegram identity, shopping state and user support. Payment flows are simulated or sandbox-only; production payment and automated refund integrations are not claimed.
+
+**Review:** [domain models](store/models.py), [business services](store/services.py), [store tests](store/tests.py).
+
+---
+
 Одна адаптивная Django-страница работает в обычном браузере и как Telegram Mini App. В проекте есть PostgreSQL, Django Admin, каталог из 29 демотоваров, корзина, заказы, личный кабинет, отзывы, вопросы, возвраты, подборки, демооплата и тестовый виджет ЮKassa. Реальных списаний нет: подключать можно только тестовый магазин; юридические страницы — заглушки.
 
 ## Запуск с нуля
